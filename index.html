@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Domaine Morisseau — Handmade Beaujolais Villages Wine</title>
+  <meta name="description" content="Domaine Morisseau crafts artisan Beaujolais Villages wines by hand since 2020. Two exceptional cuvées — Vortillon Côteau &amp; Le Crêt — rooted in the terroir of Beaujolais and Burgundy." />
+  <meta name="keywords" content="Domaine Morisseau, Beaujolais, Beaujolais Villages, Gamay, vin artisanal, Vortillon, Côteau, Le Crêt, vin Beaujolais, winemaker, Pierre Morisseau, Jill Zhang" />
+  <meta name="author" content="Domaine Morisseau" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://domainemorisseau.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://domainemorisseau.com/" />
+  <meta property="og:title" content="Domaine Morisseau — Handmade Beaujolais Villages Wine" />
+  <meta property="og:description" content="Domaine Morisseau crafts artisan Beaujolais Villages wines by hand since 2020. Two exceptional cuvées — Vortillon Côteau &amp; Le Crêt." />
+  <meta property="og:image" content="https://domainemorisseau.com/images/hero.png" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Domaine Morisseau" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Domaine Morisseau — Handmade Beaujolais Villages Wine" />
+  <meta name="twitter:description" content="Artisan winemakers handcrafting Beaujolais wines since 2020. Discover our two exceptional cuvées." />
+  <meta name="twitter:image" content="https://domainemorisseau.com/images/hero.png" />
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Winery",
+    "name": "Domaine Morisseau",
+    "description": "Artisan winemakers handcrafting Beaujolais Villages wines since 2020.",
+    "url": "https://domainemorisseau.com",
+    "logo": "https://domainemorisseau.com/images/logo.svg",
+    "image": "https://domainemorisseau.com/images/hero.png",
+    "email": "domainemorisseau@gmail.com",
+    "sameAs": [
+      "https://www.instagram.com/domaine.morisseau",
+      "https://www.vivino.com/FR/fr/domaine-morisseau-beaujolais-villages-beaujolais-villages/w/12331773",
+      "https://www.wine-searcher.com/merchant/220743-domaine-morisseau"
+    ],
+    "founder": [
+      { "@type": "Person", "name": "Pierre Morisseau" },
+      { "@type": "Person", "name": "Jill Zhang" }
+    ],
+    "foundingDate": "2020",
+    "areaServed": "FR",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Beaujolais",
+      "addressCountry": "FR"
+    }
+  }
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QPCP96RNWK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QPCP96RNWK');
+  </script>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <img src="images/logo.svg" alt="Domaine Morisseau" />
+      <div class="nav-logo-text">
+        Domaine Morisseau
+        <span>Beaujolais Villages</span>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="index.html#owner">The Owner</a></li>
+      <li><a href="wines.html">Our Wines</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="index.html#newsletter">News &amp; Update</a></li>
+      <li><a href="#more">More</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <nav class="nav-mobile" id="navMobile">
+    <button class="nav-mobile-close" id="navClose" aria-label="Close menu">&times;</button>
+    <a href="index.html" onclick="closeMenu()">Home</a>
+    <a href="index.html#owner" onclick="closeMenu()">The Owner</a>
+    <a href="wines.html" onclick="closeMenu()">Our Wines</a>
+    <a href="index.html#contact" onclick="closeMenu()">Contact</a>
+    <a href="index.html#newsletter" onclick="closeMenu()">News &amp; Update</a>
+    <a href="#more" onclick="closeMenu()">More</a>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Domaine Morisseau vineyards" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Domaine Morisseau · Beaujolais</span>
+      <h1 class="hero-title">
+        Treat Yourself<br />With An <em>Artisan</em><br />Wine
+      </h1>
+      <p class="hero-subtitle">Handmade in Beaujolais since 2020</p>
+      <div class="hero-actions">
+        <a href="wines.html" class="btn btn-primary">Discover the Wines</a>
+        <a href="#owner" class="btn btn-outline-light">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER ========== -->
+  <section class="newsletter" id="newsletter">
+    <span class="label" style="color:var(--gold-lt); display:block; margin-bottom:.8rem;">Stay in the know</span>
+    <h2>Join Our <em style="font-family:var(--ff-serif); font-style:italic;">Mailing List</em></h2>
+    <p>Be the first to hear about new vintages, events, and stories from the cellar.</p>
+    <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+      <input type="email" placeholder="Your email address" required aria-label="Email address" />
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- ========== OWNER ========== -->
+  <section class="section-owner" id="owner">
+    <div class="owner-img-wrap">
+      <img src="images/owner.png" alt="Jill Zhang &amp; Pierre Morisseau" loading="lazy" />
+    </div>
+    <div class="owner-text">
+      <span class="label">Meet the Winemakers</span>
+      <h2 class="section-title">The Owners</h2>
+      <p class="owner-names">Jill Zhang &amp; Pierre Morisseau</p>
+      <div class="divider left"></div>
+      <p>
+        We are a passionate couple with expertise in wine and wine accessories,
+        reveling in the world of oenology together as devoted enthusiasts.
+        Rooted in the beautiful terroir of Beaujolais, we pour our hearts into
+        every bottle we craft — believing that truly great wine begins with
+        genuine love for the land.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== WINES INTRO ========== -->
+  <section class="section-wines-intro" id="wines">
+    <div class="wines-intro-inner">
+      <div class="wines-intro-text">
+        <span class="label">Our Philosophy</span>
+        <h2 class="section-title" style="color:var(--cream);">Our Wines</h2>
+        <div class="divider left"></div>
+        <p>
+          We are treating Beaujolais Villages with the same meticulous care as
+          Grand Crus. Immersed in the rich winemaking traditions of Beaujolais
+          and Burgundy, our two cuvées are meticulously crafted. Rooted in the
+          essence of the region, we passionately adhere to time-honored
+          practices to elevate and amplify the unique qualities of our
+          extraordinary terroir.
+        </p>
+        <p>
+          Every step in our winemaking process is an ode to the remarkable
+          heritage, ensuring that each sip encapsulates the authentic spirit of
+          the land from which it originates.
+        </p>
+        <a href="wines.html" class="btn btn-gold">Discover The Wines</a>
+      </div>
+      <div class="wines-intro-img">
+        <img src="images/homepage-wine.png" alt="Domaine Morisseau wine bottles" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOCIAL / FILLER ========== -->
+  <section class="section-social" id="contact">
+    <span class="label">Find Us Online</span>
+    <h2>Follow the <em style="font-family:var(--ff-serif); font-style:italic;">Journey</em></h2>
+    <div class="divider"></div>
+    <p>
+      Follow our story on Instagram and reach out by email — we love connecting
+      with fellow wine enthusiasts.
+    </p>
+    <div class="social-links">
+      <a
+        href="https://www.instagram.com/domaine.morisseau"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="social-link"
+      >
+        <!-- Instagram icon -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+        </svg>
+        @domaine.morisseau
+      </a>
+      <a
+        href="mailto:domainemorisseau@gmail.com"
+        class="social-link"
+      >
+        <!-- Email icon -->
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <polyline points="2,4 12,13 22,4"/>
+        </svg>
+        domainemorisseau@gmail.com
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="images/logo.svg" alt="Domaine Morisseau" />
+          <p>
+            Artisan winemakers handcrafting Beaujolais wines with passion and
+            precision. Every bottle tells the story of our extraordinary terroir.
+          </p>
+          <div style="display:flex; gap:.8rem; margin-top:.5rem;">
+            <a
+              href="https://www.instagram.com/domaine.morisseau"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="color:rgba(250,247,240,.4); transition:color .3s;"
+              onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='rgba(250,247,240,.4)'"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a
+              href="mailto:domainemorisseau@gmail.com"
+              style="color:rgba(250,247,240,.4); transition:color .3s;"
+              onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='rgba(250,247,240,.4)'"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <polyline points="2,4 12,13 22,4"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#owner">The Owner</a></li>
+            <li><a href="wines.html">Our Wines</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="index.html#newsletter">News &amp; Update</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <a href="mailto:domainemorisseau@gmail.com">domainemorisseau<br/>@gmail.com</a>
+            </li>
+            <li style="margin-top:1rem;">
+              <a href="https://www.instagram.com/domaine.morisseau" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </li>
+            <li>
+              <a href="https://www.wine-searcher.com/merchant/220743-domaine-morisseau" target="_blank" rel="noopener noreferrer">Wine Searcher</a>
+            </li>
+            <li>
+              <a href="https://www.vivino.com/FR/fr/domaine-morisseau-beaujolais-villages-beaujolais-villages/w/12331773" target="_blank" rel="noopener noreferrer">Vivino</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Domaine Morisseau. All rights reserved.</p>
+        <p>Developed by <a href="https://shivantra.com" target="_blank" rel="noopener noreferrer">Shivantra</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Mobile menu
+    const navToggle = document.getElementById('navToggle');
+    const navMobile = document.getElementById('navMobile');
+    const navClose  = document.getElementById('navClose');
+
+    navToggle.addEventListener('click', () => navMobile.classList.add('open'));
+    navClose.addEventListener('click',  closeMenu);
+    function closeMenu() { navMobile.classList.remove('open'); }
+
+    // Newsletter
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const input = e.target.querySelector('input');
+      const btn   = e.target.querySelector('button');
+      btn.textContent = 'Thank you!';
+      btn.disabled = true;
+      input.value = '';
+      setTimeout(() => { btn.textContent = 'Subscribe'; btn.disabled = false; }, 3000);
+    }
+
+    // Fade-in on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: .12 });
+
+    document.querySelectorAll('.section-owner, .wines-intro-inner, .section-social').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(32px)';
+      el.style.transition = 'opacity .75s ease, transform .75s ease';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
